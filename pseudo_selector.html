@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pseudo class Selector</title>
+        <style>
+            button:hover {
+                cursor: grabbing;
+            }
+            button:active {
+                background-color: yellowgreen;
+            }
+
+            a:active {
+                color: yellow;
+            }
+            .input:checked {
+                color: brown;
+            }
+            input:focus {
+                border: 2px solid black;
+            }
+            p:first-child {
+                font-style: bold;
+                color: red;
+            }
+            li:nth-child(2) {
+                color: orange;
+                font-size: 20px;
+                font-family: 'Poppins', sans-serif;
+                font-weight: bolder;
+            }
+            p:last-child {
+                font-style: italic;
+            }
+            a:visited {
+                color: palevioletred;
+            }
+            input[type="checkbox"]:checked {
+                background-color: chartreuse;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Pseudo-class Selector</h1>
+        <p>This is the ffirsth paragraph.</p>
+        <p>This is the second paragraph.</p>
+        <ul>
+            <li>item 1</li>
+            <li>item 2</li>
+        </ul>
+        <input type="text" placeholder="Enter Text">
+        <label for="check">Checkbox</label>
+        <input type="checkbox" id="check" value="checkbox" class="input">
+
+        <a href="https://www.google.com/">Google</a>
+        <button>submit</button>
+    </body>
+</html>

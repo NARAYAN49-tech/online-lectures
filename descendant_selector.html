@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descendant Selector</title>
+    <style>
+        .paragraph p {
+            background-color: yellow;
+        }
+        .paragraph2 p {
+            background-color: brown;
+        }
+        #paragraph p{
+            background-color: blueviolet;
+        }
+        div p {
+            background-color: orangered;
+        }
+    </style>
+</head>
+<body>
+    <h1>Descendant Selector</h1>
+    <div id="paragraph">
+        <p>This is paragraph with id</p>
+    </div>
+    <div class="paragraph2" id="paragraph">
+        <p>This is a paragraph inside a div.</p>
+    </div>
+    <div class="paragraph2">
+        <p>This is a paragraph inside a div.</p>
+    </div>
+    
+</body>
+</html>

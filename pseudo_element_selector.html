@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p::before {
+            content: '&&';
+            color: brown;
+        }
+        p::first-line {
+            color: red;
+            font-size: 20px;
+        }
+        p::first-letter {
+            color: blue;
+            font-size: larger;
+        }
+
+        p::after {
+            color: blue;
+            font-size: medium;
+        }
+        p::before {
+            color:greenyellow ;
+        }
+        input::content {
+            color: orchid;
+        }
+        input::first-letter {
+            color: yellow;
+        }
+        p::selection {
+            background-color: orange;
+        }
+        input::content {
+            background-color: blueviolet;
+        }
+        input::placeholder {
+                color: rgb(194, 27, 27);
+                font-style: italic;
+        }
+        input::placeholder {
+            background-color: cadetblue;
+        } */
+
+        p::before {
+            content: "*";
+            color: blue;
+        }
+
+        p::after {
+            content: " :After";
+            color: chartreuse;
+        }
+
+        p::first-letter {
+            font-size: 60px;
+            color: orange;
+        }
+
+        p::first-line {
+            font-style: italic;
+            font-weight: 800;
+            color: brown;
+        }
+
+        ::selection {
+            background-color: burlywood;
+            color: seagreen;
+        }
+
+        input::placeholder {
+            color: blueviolet;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p> Today's Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis sequi repellendus magni, id eum iure? Work :After</p>
+    <p> Today's Work </p>
+    <p> Today's Work </p>
+    <p> Today's Work </p>
+    <input type="text" name="fname" placeholder="first name">    
+</body>
+</html>

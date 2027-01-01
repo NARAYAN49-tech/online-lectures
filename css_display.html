@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Display</title>
+    <style>
+        .section {
+            display: inline-block;
+        }
+        .flex {
+            display: flex;
+        }
+        .block {
+            display: none;
+        }
+        .inline-block {
+            display: inline-block;
+        }
+        .section-grid {
+            display: grid;
+            grid-template-columns: 2fr 2fr;
+            grid-template-rows: 4fr;
+            gap: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <h2>Display: Flex</h2>
+        <p class="flex">Box1</p>
+        <p class="flex">Box2</p>
+        <p class="flex">Box3</p>
+    </div>
+    <div class="section">
+        <h2>Display: Block</h2>
+        <p class="block">Box1</p>
+        <p class="block">Box2</p>
+        <p class="block">Box3</p>
+    </div>
+    <div class="section">
+        <h2>Display: Inline-block</h2>
+        <p class="inline-block">Box1</p>
+        <p class="inline-block">Box2</p>
+        <p class="inline-block">Box3</p>
+    </div>
+    <div class="section-grid">
+        <h2>Display: grid</h2>
+        <p class="grid">Box1</p>
+        <p class="grid">Box2</p>
+        <p class="grid">Box3</p>
+    </div>
+</body>
+</html>
